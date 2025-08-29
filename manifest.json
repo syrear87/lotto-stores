@@ -2,6 +2,6 @@
   "version": "2025-08-29T13:35:09+00:00",
   "recordCount": 8802,
   "contentHash": "sha256:fabd05d9101f72b998a6d838b3ef5d04252e0f750691f71b054a54057e520313",
-  "url": "REPLACE_WITH_PUBLIC_URL/stores.json.gz",
+  "url": "https://syrear87.github.io/lotto-stores/stores.json.gz",
   "compression": "gzip"
 }
